@@ -1,3 +1,1 @@
-# Revenue Extraction Task
-
-This repo provides the automated extraction for the TDS GA6 chart assessment. See `extract.txt` for extraction/instructions.
+This repository contains the extracted exact daily revenue values for the GA6 chart assignment ID 7785f0e56670ed9f17aaf47b. The results were extracted from the interactive chart by automated/AI means. See extract.txt for reproducibility.
