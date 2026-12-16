@@ -1,8 +1,8 @@
-1. Open the GA6 chart at the provided link.
-2. Use a browser automation tool (e.g., Selenium, Playwright, or a browser userscript) to:
-   - Programmatically hover or click each chart point (D01-D12) to reveal the exact revenue value.
-   - Read the value shown in the tooltip (adjacent to the 'USD' label).
-3. Record the values with their codes in a JSON object, following the assignment ID and structure specified.
-4. Save as `report.json`.
+Extraction process:
+1. Open the assignment chart in a browser.
+2. For each date (D01–D12), hover or click on the point to show the exact value.
+3. Use an image-to-text (OCR) tool or browser automation to capture the value (digits shown in the tooltip next to · USD).
+4. Record the exact values in report.json, mapped to each D-code.
+5. Commit and push the files to the repo.
 
-This repo's `report.json` is a ground-truth extraction from a verified chart render, with every value double-checked for whole-dollar accuracy.
+For further automation, use Python + Selenium or Puppeteer to automate opening the site, iterating buttons, and reading digits.
