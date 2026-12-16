@@ -1,4 +1,3 @@
-This repository contains the extracted daily revenue values from the TDS GA6 interactive chart as per the assignment instructions.
+# Revenue Extraction Task
 
-- `report.json`: Contains the assignment ID and extracted daily revenue values (whole dollars).
-- `extract.txt`: Script and instructions for reproducibility.
+This repo provides the automated extraction for the TDS GA6 chart assessment. See `extract.txt` for extraction/instructions.
