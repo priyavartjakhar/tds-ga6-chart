@@ -1,8 +1,6 @@
-Extraction process:
-1. Open the assignment chart in a browser.
-2. For each date (D01–D12), hover or click on the point to show the exact value.
-3. Use an image-to-text (OCR) tool or browser automation to capture the value (digits shown in the tooltip next to · USD).
-4. Record the exact values in report.json, mapped to each D-code.
-5. Commit and push the files to the repo.
-
-For further automation, use Python + Selenium or Puppeteer to automate opening the site, iterating buttons, and reading digits.
+1. Open the chart URL as provided by the assessment.
+2. Hover over/click each point or use the date buttons to ensure the exact revenue value is displayed in the UI for every 'Dx' label.
+3. Record the value shown below the chart (e.g., 'D01 · USD 45450').
+4. Enter each value as a whole integer dollar in report.json matching the corresponding day label.
+5. Double check that the assignment ID matches the one in the UI: 7785f0e56670ed9f17aaf47b
+6. Commit report.json, README.md, and extract.txt to the repository at the same commit.
