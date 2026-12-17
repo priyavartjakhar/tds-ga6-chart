@@ -1,1 +1,1 @@
-This submission contains the revenue report for assignment ID de3af11cfa4946693b3c73b2 with exact whole-dollar values for all 12 daily revenue dates (D01-D12), as required by the assignment. See extract.txt for the extraction procedure.
+This repo contains report.json for the graded TDS revenue chart. All values are exact as read directly from the chart images. See extract.txt for automation or extraction instructions.
