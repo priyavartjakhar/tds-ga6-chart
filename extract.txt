@@ -1,5 +1,6 @@
-1. Open the chart and for each date (D01..D12), click its dedicated button or bar to show the exact revenue in the tooltip.
-2. Record the number shown in the tooltip for each date.
-3. Fill in report.json as: {"assignment":"de3af11cfa4946693b3c73b2","values":{"D01":value,...,"D12":value}}
-4. Commit report.json, README.md, and extract.txt to the public GitHub repository.
-5. Submit the permalink of report.json with the commit SHA when finished.
+To extract values:
+1. Open the assignment page and display the interactive chart for both Week 1 and Week 2.
+2. For each date (D01-D12), click the corresponding bar or date button to show the exact revenue in the tooltip.
+3. Record each value exactly as shown (whole USD, no rounding).
+4. Populate the JSON report as: {"assignment":"de3af11cfa4946693b3c73b2","values":{"D01":<value1>, ..., "D12":<value12>}}.
+5. Save as report.json and commit with README.md and this file.
