@@ -1,7 +1,5 @@
-1. Open the revenue chart page for assignment `de3af11cfa4946693b3c73b2`.
-2. For each date D01-D12, select it on the chart to view the exact USD value (displayed below the chart in a distinct font).
-3. Record the integer value for each date label.
-4. Format the results as JSON, mapping each Dxx label to its value under the `values` key, include the correct assignment ID, and save as `report.json`.
-5. Add a README.md summarizing this extraction.
-
-No code is needed; all values are to be visually copied from the chart.
+1. Open the chart and for each date (D01..D12), click its dedicated button or bar to show the exact revenue in the tooltip.
+2. Record the number shown in the tooltip for each date.
+3. Fill in report.json as: {"assignment":"de3af11cfa4946693b3c73b2","values":{"D01":value,...,"D12":value}}
+4. Commit report.json, README.md, and extract.txt to the public GitHub repository.
+5. Submit the permalink of report.json with the commit SHA when finished.
