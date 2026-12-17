@@ -1,6 +1,1 @@
-# Revenue Observatory Extract
-
-This repository contains the extracted daily revenue values for assignment `de3af11cfa4946693b3c73b2` as per the confidential assessment instructions.
-
-- All values are copied from the chart's exact per-day display.
-- See `extract.txt` for reproduction instructions.
+This repository contains the answer to the TDS GA6 chart assignment for assignment ID de3af11cfa4946693b3c73b2. The revenue values for all 12 dates were extracted as whole-dollar values per instructions.
