@@ -1,1 +1,1 @@
-This repository contains the answer to the TDS GA6 chart assignment for assignment ID de3af11cfa4946693b3c73b2. The revenue values for all 12 dates were extracted as whole-dollar values per instructions.
+This submission contains the revenue report for assignment ID de3af11cfa4946693b3c73b2 with exact whole-dollar values for all 12 daily revenue dates (D01-D12), as required by the assignment. See extract.txt for the extraction procedure.
