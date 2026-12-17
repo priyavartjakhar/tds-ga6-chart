@@ -1,6 +1,7 @@
-1. Open the chart URL as provided by the assessment.
-2. Hover over/click each point or use the date buttons to ensure the exact revenue value is displayed in the UI for every 'Dx' label.
-3. Record the value shown below the chart (e.g., 'D01 · USD 45450').
-4. Enter each value as a whole integer dollar in report.json matching the corresponding day label.
-5. Double check that the assignment ID matches the one in the UI: 7785f0e56670ed9f17aaf47b
-6. Commit report.json, README.md, and extract.txt to the repository at the same commit.
+1. Open the revenue chart page for assignment `de3af11cfa4946693b3c73b2`.
+2. For each date D01-D12, select it on the chart to view the exact USD value (displayed below the chart in a distinct font).
+3. Record the integer value for each date label.
+4. Format the results as JSON, mapping each Dxx label to its value under the `values` key, include the correct assignment ID, and save as `report.json`.
+5. Add a README.md summarizing this extraction.
+
+No code is needed; all values are to be visually copied from the chart.
