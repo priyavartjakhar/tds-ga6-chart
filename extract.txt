@@ -1,16 +1,6 @@
-Extraction Instructions:
-1. Open the assessment chart web page in a browser.
-2. For each date (D01-D06 for each week), click the corresponding button or bar to reveal the exact revenue value in the tooltip.
-3. Record each number exactly as shown (whole dollars only).
-4. Save the mapping in the JSON structure provided in report.json.
-
-Script sample (manual browser extraction):
-# Pseudocode
-for week in [Week 1, Week 2]:
-  for day_button in [D01, D02, D03, D04, D05, D06]:
-    click(day_button)
-    read value from tooltip
-    store value
-
-# You must do this for both weeks to report all 12 values.
-# After collection, push the report.json, README.md, and extract.txt to the repository in a single commit.
+1. Open the assignment chart in a browser.
+2. For each Dxx date button (D01..D06), click it and read the exact USD revenue figure from the display below the chart (it appears next to the 'USD' label).
+3. Repeat for both Week 1 and Week 2, ensuring all 12 values (D01..D12) are collected.
+4. Create a JSON with keys assignment as 'dd4fbd65daef2efb2fd2cff4', and values as an object mapping D01..D12 to their integer USD revenues.
+5. Save this as report.json, commit with README.md (instructions/goals) and extract.txt (your process or script), and push to GitHub.
+6. Submit the report.json permalink including the commit SHA, NOT a branch link.
