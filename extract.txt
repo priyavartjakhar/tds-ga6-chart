@@ -1,8 +1,7 @@
-Step-by-step extraction instructions:
-1. Visit the 'Daily revenue' chart with the relevant assignment ID.
-2. For each date button (D01-D12), click to reveal the exact revenue value in the tooltip at the bottom left.
-3. Record each value as an integer (whole dollars, no commas or decimals).
-4. Create a JSON object using the template: {"assignment":"dd4fbd65daef2efb2fd2cff4","values":{"D01":..., ...}}
-5. Repeat for both weeks (change 'Week' selector as needed).
-6. Double-check all 12 values against the tooltip popups for accuracy.
-7. Save as report.json and commit to the root of the repository.
+1. Open the GA6 revenue chart at the assignment page.
+2. For each date label (D01-D12):
+    a. Switch between Week 1 and Week 2 using the dropdown.
+    b. Click each date button (D01, D02, etc.) to show the exact revenue value below the chart.
+    c. Type the whole number value as shown, with no rounding.
+3. Map each value to its date code in a JSON object (see report.json).
+4. Save and publish this file, along with README.md and this extract.txt, to the repository.
