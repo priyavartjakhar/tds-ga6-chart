@@ -1,1 +1,5 @@
-This submission contains the exact revenue figures for all six days of Week 1 for Assignment ID dd4fbd65daef2efb2fd2cff4. To complete the report, you must also collect values for D07-D12 (Week 2) when that chart is visible. All values were read directly from the interactive chart as whole-dollar amounts.
+This repository contains the revenue extraction result for the confidential assessment chart.
+
+Files:
+- report.json: Contains the extracted revenue values for all dates, mapped to the assignment ID.
+- extract.txt: Explains extraction procedure and script used.
