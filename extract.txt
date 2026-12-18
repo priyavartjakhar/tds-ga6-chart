@@ -1,5 +1,6 @@
-To extract the value for D06:
-1. Open the chart interface, set Week to Week 1.
-2. Click the 'D06' button below the chart or select its bar.
-3. Read the exact revenue value displayed in digits below the chart — in this case: 42580.
-4. Enter this value in the 'report.json' structure as shown.
+Instructions to extract values:
+1. Open the 'Daily revenue' chart with the assignment ID dd4fbd65daef2efb2fd2cff4.
+2. For each week, click each DXX button to reveal the exact value in the tooltip or next to the label below the chart.
+3. Record the whole-dollar values shown for D01-D12.
+4. Populate a JSON object with: {"assignment": "dd4fbd65daef2efb2fd2cff4", "values": {"D01":VALUE1, ... "D12":VALUE12}}
+5. Place your completed JSON into report.json. Also include a README.md and this extract.txt in the same GitHub commit.
