@@ -1,5 +1,3 @@
-This repository contains the revenue extraction result for the confidential assessment chart.
+This repository contains the revenue extraction solution for the TDS assignment ID dd4fbd65daef2efb2fd2cff4. The file report.json has the required JSON in the specified format with exact daily revenues for dates D01 to D06, as read from the chart.
 
-Files:
-- report.json: Contains the extracted revenue values for all dates, mapped to the assignment ID.
-- extract.txt: Explains extraction procedure and script used.
+Please refer to extract.txt for extraction details.
