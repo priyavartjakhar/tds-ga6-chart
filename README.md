@@ -1,5 +1,5 @@
-Extract and submit daily revenue for all 12 dates (D01–D12) for Assignment ID dd4fbd65daef2efb2fd2cff4 as described in the course instructions. Use extract.txt for extraction/reproduction details.
+# Revenue Observatory GA6 Chart Submission
 
-This commit contains:
-- report.json: The required answer object (see extract.txt for method)
-- extract.txt: Extraction instructions or script
+This repository contains the answer to the GA6 chart revenue reading task for assignment dd4fbd65daef2efb2fd2cff4. All values are extracted exactly as instructed from the provided chart, using the interactive tool.
+
+See `extract.txt` for extraction details.
