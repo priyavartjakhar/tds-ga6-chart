@@ -1,1 +1,5 @@
-This submission contains the required files for the TDS GA6 graded chart: report.json (with assignment ID and daily values), and extract.txt (with steps/script for extraction). Fill out report.json with the exact revenue values for D01-D12 as required.
+Extract and submit daily revenue for all 12 dates (D01–D12) for Assignment ID dd4fbd65daef2efb2fd2cff4 as described in the course instructions. Use extract.txt for extraction/reproduction details.
+
+This commit contains:
+- report.json: The required answer object (see extract.txt for method)
+- extract.txt: Extraction instructions or script
