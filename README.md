@@ -1,1 +1,1 @@
-This repo contains report.json for the graded TDS revenue chart. All values are exact as read directly from the chart images. See extract.txt for automation or extraction instructions.
+This report contains the extracted revenue value for D06 as required by the assignment dd4fbd65daef2efb2fd2cff4. Each value is reported in whole dollars directly from the chart UI.
