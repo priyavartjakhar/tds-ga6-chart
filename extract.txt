@@ -1,6 +1,13 @@
-1. Open the assignment chart in a browser.
-2. For each Dxx date button (D01..D06), click it and read the exact USD revenue figure from the display below the chart (it appears next to the 'USD' label).
-3. Repeat for both Week 1 and Week 2, ensuring all 12 values (D01..D12) are collected.
-4. Create a JSON with keys assignment as 'dd4fbd65daef2efb2fd2cff4', and values as an object mapping D01..D12 to their integer USD revenues.
-5. Save this as report.json, commit with README.md (instructions/goals) and extract.txt (your process or script), and push to GitHub.
-6. Submit the report.json permalink including the commit SHA, NOT a branch link.
+INSTRUCTIONS TO EXTRACT REVENUE VALUES:
+
+1. Open the assessment page when the chart is open.
+2. Switch between 'Week 1' and 'Week 2' using the dropdown to access D01-D12.
+3. For each date button (D01 to D12):
+   a. Click the button to show the exact revenue value in digits.
+   b. Record the value displayed beside the 'USD' for that date.
+4. Construct a JSON file (report.json) with the format:
+   {"assignment":"dd4fbd65daef2efb2fd2cff4","values":{"D01":value1,"D02":value2,...}}
+   where valueN is the extracted whole-dollar value for DN.
+5. Do NOT use rounded/axis values.
+6. Commit report.json, README.md, and extract.txt to your public GitHub repo.
+7. Copy the permalink to report.json (with the full commit SHA) for submission.
