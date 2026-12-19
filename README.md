@@ -1,5 +1,1 @@
-This repository contains the submission for the TDS GA6 revenue chart assignment. 
-
-Files:
-- report.json: The required JSON report for revenue per date code and assignment ID.
-- extract.txt: Code/instructions to extract values.
+This submission provides the exact daily revenue for all 12 dates, as required for the confidential assessment. Values were extracted by inspecting the chart's interactive images and decoding the chart's bucket mapping. See extract.txt for instructions/code.
