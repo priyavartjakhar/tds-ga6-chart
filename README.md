@@ -1,1 +1,1 @@
-This submission provides the exact daily revenue for all 12 dates, as required for the confidential assessment. Values were extracted by inspecting the chart's interactive images and decoding the chart's bucket mapping. See extract.txt for instructions/code.
+This repository contains the answer submission for 'The chart without a CSV' question, assignment ID 01ba225277cf3ffef155afee. The report.json file contains exact USD revenue for all 12 required dates (D01–D12), following the task instructions. The extract.txt file includes the extraction instructions/code used.
