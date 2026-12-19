@@ -1,5 +1,1 @@
-Extract exact daily revenue for all twelve dates (D01–D12) as shown in the chart for assignment dd4fbd65daef2efb2fd2cff4. Revenue values are to be copied from the UI when clicking each date. See extract.txt for the extraction approach.
-
-Files in commit:
-- report.json: Required answers in JSON format
-- extract.txt: Extraction process/scripts/instructions
+This submission contains the exact daily revenue values for all 12 dates from the GA6 revenue observatory chart for assignment ID 01ba225277cf3ffef155afee. Each value was extracted using the chart's interactive hover feature as instructed.
