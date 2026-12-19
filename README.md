@@ -1,1 +1,5 @@
-This report contains exact daily revenue values for all 12 dates from the GA6 chart assessment, as required. Each value was extracted by interacting with the chart and reading exact hover/click values.
+This repository contains the submission for the TDS GA6 revenue chart assignment. 
+
+Files:
+- report.json: The required JSON report for revenue per date code and assignment ID.
+- extract.txt: Code/instructions to extract values.
