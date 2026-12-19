@@ -1,1 +1,1 @@
-This submission provides the exact daily revenue figures for all 12 dates as per the assignment's instructions. The values have been extracted directly from the chart's interactive tooltips. See extract.txt for details on how extraction was performed.
+This report contains exact daily revenue values for all 12 dates from the GA6 chart assessment, as required. Each value was extracted by interacting with the chart and reading exact hover/click values.
