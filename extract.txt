@@ -238,3 +238,13 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("Stopped.")
+:
+
+To extract the exact revenue values for dates D01–D12 from the TDS GA6 chart, do the following:
+
+1. Use a browser to open the chart in assessment, as the interactive controls reveal exact values by clicking each point/date.
+2. Switch the 'Date range (zoom)' control to D01–D04, D05–D08, and D09–D12 in turn.
+3. For each segment, click every date button below the chart (D01, D02, ... D12) and note the exact revenue as shown near the bottom left of the panel.
+4. Enter these values into 'report.json' in the required format.
+
+(If an extraction script is needed, use browser automation with Selenium or Playwright to click all ranges and buttons, then OCR or extract from the tooltip/image, but manual reading from the UI yields the officially intended values without risk of missing hidden variations.)
