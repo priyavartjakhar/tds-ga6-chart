@@ -1,1 +1,1 @@
-This submission contains the exact daily revenue values for all 12 dates from the GA6 revenue observatory chart for assignment ID 01ba225277cf3ffef155afee. Each value was extracted using the chart's interactive hover feature as instructed.
+This submission provides the exact daily revenue figures for all 12 dates as per the assignment's instructions. The values have been extracted directly from the chart's interactive tooltips. See extract.txt for details on how extraction was performed.
