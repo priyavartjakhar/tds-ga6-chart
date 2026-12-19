@@ -1,1 +1,1 @@
-This repo contains files for the TDS GA6 chart exact revenue extraction assignment (ID: 01ba225277cf3ffef155afee). The report.json contains mapping from date codes D01–D12 to the exact revenue in whole dollars as required. The extract.txt gives instructions and (if needed) a program to extract the values.
+This repository contains the extracted daily revenue values (USD, whole dollars) for the assignment `01ba225277cf3ffef155afee`, as required by the TDS assessment. All date codes and revenues were extracted using automated browser scripting per the instructions.
